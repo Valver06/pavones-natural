@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef3e6"/><stop offset="1" stop-color="#bcd9b4"/></linearGradient></defs>
+  <rect width="400" height="260" rx="24" fill="url(#g)"/>
+  <circle cx="320" cy="60" r="30" fill="#f2a93b" opacity=".8"/>
+  <path d="M0 178c80-54 142-8 210-56 60-42 116 12 190-24v162H0V178Z" fill="#2f9c70" opacity=".45"/>
+  <path d="M0 214c86-40 150 8 224-28 68-32 118 12 176-16v90H0v-46Z" fill="#0c4436" opacity=".72"/>
+  <path d="M54 232c28-48 92-36 102-82 8-36-22-48-2-82" stroke="#fff8e8" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 16" opacity=".9"/>
+  <g transform="translate(300 168)">
+    <circle cx="0" cy="0" r="38" fill="#fff8e8" opacity=".92"/>
+    <circle cx="0" cy="0" r="31" stroke="#0c4436" stroke-width="2"/>
+    <path d="m0-26 8 22-8 8-8-8 8-22Z" fill="#f2a93b"/>
+    <path d="m0 26 8-22-8-8-8 8 8 22Z" fill="#0c4436" opacity=".75"/>
+    <path d="M0-38v8M0 30v8M-38 0h8M30 0h8" stroke="#0c4436" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g stroke="#bfe8d0" stroke-width="3" stroke-linecap="round" opacity=".65">
+    <path d="M18 220c50-18 88 10 136-8"/><path d="M210 238c50-16 88 8 132-8"/>
+  </g>
+</svg>

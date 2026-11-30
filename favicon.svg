@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pavones Natural">
+  <rect width="64" height="64" rx="14" fill="#0c4436"/>
+  <circle cx="46" cy="18" r="8" fill="#f2a93b"/>
+  <path d="M10 40c6-5 12-5 18 0s12 5 18 0" fill="none" stroke="#e7f5ed" stroke-width="4" stroke-linecap="round"/>
+  <path d="M10 49c6-5 12-5 18 0s12 5 18 0" fill="none" stroke="#9ed8bd" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 23c0-5 5-9 11-9-1 6-4 10-11 9z" fill="#2f9c70"/>
+  <path d="M18 24c3-3 6-5 10-7" fill="none" stroke="#0c4436" stroke-width="2" stroke-linecap="round"/>
+</svg>

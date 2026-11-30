@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (solo si se instalan herramientas de desarrollo)
+node_modules/
+npm-debug.log*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Registros del servidor local
+*.log
