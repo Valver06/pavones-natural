@@ -3,6 +3,14 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 La guía usa versiones `MAYOR.MENOR.PARCHE`.
 
+## [1.1.2] — 2026-11-30
+
+- `canonical`, `og:url`, `og:image` y `twitter:image` absolutos para
+  `https://valver06.github.io/pavones-natural/`.
+- JSON-LD con URL e `isAccessibleForFree`.
+- `sitemap.xml` generado y `Sitemap:` añadido a `robots.txt`.
+- `.nojekyll`, `.gitignore` y `.gitattributes` para publicar en GitHub Pages.
+
 ## [1.1.1] — 2026-11-30
 
 ### Rendimiento

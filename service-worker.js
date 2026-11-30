@@ -1,7 +1,7 @@
 /* Pavones Natural · caché offline.
  * Sube VERSION cuando cambies HTML, CSS, JS, iconos o la portada.
  */
-const VERSION = 'pavones-natural-v1.1.1';
+const VERSION = 'pavones-natural-v1.1.2';
 const CACHE = VERSION;
 
 const CORE = [

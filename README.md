@@ -111,27 +111,34 @@ tienen su propia sección de créditos por requisitos de licencia.
 
 ## Publicar gratis en GitHub Pages
 
-1. Crea un repositorio público, por ejemplo `pavones-natural`.
-2. Sube la carpeta completa: `index.html`, `404.html`, `robots.txt`,
-   `styles.css`, `app.js`, `datos.js`, `catalogo.js`, `bibliografia.js`,
-   `creditos-imagenes.js`, `manifest.webmanifest`, `service-worker.js`,
-   `favicon.svg`, `servidor.py`, `validar.mjs`, `package.json`, `CHANGELOG.md`,
-   `.github/`, `herramientas/`, `iconos/` e `imagenes/` con `fotos/`,
-   `fotos/480/` y `fotos/960/`.
-3. En GitHub: **Settings → Pages → Source: Deploy from a branch → main / root**.
-4. En unos minutos queda en `https://TU-USUARIO.github.io/pavones-natural/`.
-5. Cuando publiques, cambia las URLs relativas de `og:image` y `canonical` por
-   la URL absoluta del sitio para que las vistas previas sociales sean fiables.
-6. Genera el sitemap y actualiza `robots.txt` con la URL definitiva:
+La guía está preparada para publicarse en:
+
+```text
+https://valver06.github.io/pavones-natural/
+```
+
+1. En GitHub: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
+2. En unos minutos queda disponible en esa URL.
+3. `canonical`, `og:url`, `og:image`, `twitter:image`, `sitemap.xml` y
+   `robots.txt` ya apuntan a esa dirección.
+
+Si cambias de usuario, repositorio o dominio:
+
+1. Actualiza `canonical`, `og:url`, `og:image` y `twitter:image` en
+   `index.html`.
+2. Regenera el sitemap y `robots.txt`:
 
    ```bash
    node herramientas/generar-sitemap.mjs https://TU-USUARIO.github.io/pavones-natural/
    ```
 
+El repositorio incluye `.nojekyll` para que GitHub Pages sirva los archivos sin
+procesarlos con Jekyll, y `.gitattributes` para conservar los binarios.
+
 ## Mantenimiento de la PWA
 
 - Si cambias HTML, CSS, JS, iconos o la portada, sube `VERSION` en
-  `service-worker.js` (`pavones-natural-v1.1.1` → `v1.1.2`) y la versión de
+  `service-worker.js` (`pavones-natural-v1.1.2` → `v1.1.3`) y la versión de
   `package.json`. La validación falla si no coinciden.
 - El service worker solo se registra en `http://` o `https://`; en `file://`
   la guía funciona igual, sin instalación.
